@@ -1,14 +1,13 @@
-'use strict'
+"use strict"
 
-
-const botaoTrocarCor = document.getElementById("botao-trocar-cor")
-const trocarCorVerde = document.getElementById("botao-verde")
-const trocarCorVermelho = document.getElementById("botao-vermelho")
+const botaoTrocarCor = document.getElementById("botao-trocar-cor");
+const botaoVerde = document.getElementById("botao-verde");
+const botaoVermelho = document.getElementById("botao-vermelho");
 
 
 function trocarCor(){
     const corUsuario = document.getElementById("cor-usuario").value
-    // document.documentElement.style.setProperty("--color-bg",  corUsuario)
+    document.documentElement.style.setProperty("--color-bg",  corUsuario)
 
     if(corUsuario == "verde escuro"){
         document.documentElement.style.setProperty("--color-bg",  "#4f784e")
@@ -20,16 +19,17 @@ function trocarCor(){
     
 }
 
-function trocarCorVerde(){
-    document.documentElement.style.setProperty("--color-bg", "green") 
+
+function mudarCorVerde() {
+    document.documentElement.style.setProperty("--color-bg", "green");
 }
 
-function trocarCorVermelho(){
-    document.documentElement.style.setProperty("--color-bg",  "red") 
+function mudarCorVermelho() {
+    document.documentElement.style.setProperty("--color-bg", "red");
 }
 
-//o listener vê se algum botão foi clicado
-botaoTrocarCor.addEventListener('click', trocarCor)
-trocarCorVerde.addEventListener('click', trocarCorVerde)
-trocarCorVermelho.addEventListener('click',trocarCorVermelho)
+// Adicionando os event listeners
+botaoTrocarCor.addEventListener('click', trocarCor);
+botaoVerde.addEventListener('click', mudarCorVerde);
+botaoVermelho.addEventListener('click', mudarCorVermelho);
 

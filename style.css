@@ -5,9 +5,9 @@
 }
 
 :root{
-    --color-bg: rgb(255, 255, 255);
-    
+    --color-bg: rgb(255, 255, 255);  
 }
+
 body{
     height: 100dvh;
     display: flex;
@@ -19,6 +19,13 @@ body{
 }
 
 input{
-    border-radius: 10px;
+    height: 30px;
+    border-radius: 4vh;
+}
+button{
+   width: 10vh;
+    height: 4vh;
+    border-radius: 4vh;
+    border: 0; 
 }
 
